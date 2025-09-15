@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../public/css/swiper.css">
+  <link rel="stylesheet" href="../public/css/index.css">
+  <link rel="stylesheet" href="../public/css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <title>Documento</title>
+</head>
+<body>
+
+  <main class="main sentry">
+    <!-- FORMULARYS SECTION -->
+    <section class="sentry formularios w100 h100 col ">
+
+      <!-- TITLES -->
+      <figure class="sentry titular w100 col">
+        <h2>vvhMyAdmin</h2>
+        <p>una plataforma en la que puedes administrar y ocuparte de tus estudiantes y de sus notas o calificaciones</p>
+      </figure>
+
+      <!-- FORMULARY SLIDERS -->
+      <section class="swiper sentry from-size">
+        <!-- FORMULARY STUDENTS -->
+        <section class="swiper-wrapper h100-vn">
+          <article class="swiper-slide formulario">
+            <h2>Registro Estudiantes</h2>
+            <form action="" class="sentry col" id="formID">
+                
+              <div class="sentry col">
+                <label for="">Nombre</label>
+                <input type="text" id="name" placeholder="2 caracteres minimos">
+              </div>
+
+              <div class="sentry col">
+                <label for="">Edad</label>
+                <input type="number" id="age" placeholder="14 (minimo)">
+              </div>
+
+              <div class="sentry curso">
+                <label for="">curso</label>
+                <select name="" id="curso">
+                  <option value="1">1° Medio</option>
+                  <option value="2">2° Medio</option>
+                  <option value="3">3° Medio</option>
+                  <option value="4">4° Medio</option>
+                </select>
+              </div>
+
+              <div>
+                <input type="radio" name="jornada" id="morning" value="Mañana">
+                <label>Mañana</label>
+              </div>
+
+              <div>
+                <input type="radio" name="jornada" id="later" value="Tarde">
+                <label>Tarde</label>
+              </div>
+
+              <div class="sentry sam">
+                <input type="checkbox" name="" id="check">
+                <label>Acepto los Terminos</label>
+              </div>
+
+              <button id="submit" type="submit" class="anti-rechage">Subir</button>
+
+            </form>
+          </article>
+
+          <!-- FORMULARYS NOTES -->
+          <article class="swiper-slide formulario">
+            <h2>Notas</h2>
+            <form action="" id="escapa">
+                
+              <div class="sentry col note">
+                <label for="">Inserte nota</label>
+                <input type="number" placeholder="1.0" id="note">
+              </div>
+
+              <div class="btnCont2">
+                <button class="anti-rechage odd" id="add">Agregar</button>
+                <button class="anti-rechage odd" id="calc">Calcular</button>
+              </div>
+  
+            </form>
+          </article> 
+
+        </section>
+
+        <div class="cont-btn sentry between w100">
+          <button class="swiper-button-prev control"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="swiper-button-next control"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+      </section>
+
+    </section>
+    <!-- RESULTS SECTION -->
+    <section class="almacenamiento w100 h100">
+      <section class="sentry up col">
+        <h2>estudiantes</h2>
+        <article id="estudiante"></article>
+      </section>
+      <section class="sentry down col">
+        <h2>notas</h2>
+        <article id="notas" class="notas"></article>
+      </section>
+    </section>
+
+  </main>
+
+</body>
+<script src="../public/js/swiper.js"></script>
+<script src="../public/js/main.js"></script>
+<script src="../public/js/main2222.js"></script>
+</html>
